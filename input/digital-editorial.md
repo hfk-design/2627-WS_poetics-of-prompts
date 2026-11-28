@@ -8,29 +8,29 @@ How is a digital publication built – and how do we talk about it? Translating 
 
 ## Exercise 1: Describing Publications
 
-_Thu 03.12. | 11:00–11:40 | in pairs_
+_Thu 03.12. | 11:00–11:30 | in pairs_
 
-1. **Choose** [5min] – a publication from the [examples](#examples), secretly. Copy one page’s text with its structure (title, author, lead, navigation …).
-2. **Describe** [2 × 15min] – words only. Your partner sketches it (A5, at least 2 versions). Also describe scrolling, hover, mobile.
+1. **Divide** [5min] – into pairs. One person chooses a digital publication from the [examples](#examples). Make sure you don’t know the examples your partner chooses from. Now analyse the structure of your chosen text (title, author, lead, navigation …), layout (hierarchy, typefaces, sizes, colors) and interface (components, buttons, hover states, interactions).
+2. **Describe** [20min] – words only. Your partner sketches it (A5) as wireframes with pen on paper. Also describe scrolling, hover, mobile. You can iterate and adjust your prompts until it looks similar.
 3. **Compare** [5min] – _What was easy to describe? What got lost?_
 
-> **Describing is prompting.** Keep your description – in week #4 we give it to an LLM (→ [Outlook](critical-ai-literacy.md#outlook-using-ai-after-week-4)).
+> **Describing is prompting.** Keep your description (e.g. by recording it or making notes) – in week #4 we give it to an LLM (→ [Outlook](critical-ai-literacy.md#outlook-using-ai-after-week-4)).
 
 ---
 
 ## Exercise 2: Components
 
-_Thu 03.12. | 11:40–12:00 | in pairs_
+_Thu 03.12. | 11:30–11:45 | in pairs_
 
-1. **List the components** [5min] – navigation, title, lead, body text, quotes, footnotes, links, buttons, footer, colophon …
-2. **Inspect** [10min] – right-click → _Inspect_: _Which HTML elements, typefaces, sizes and colors are used? Is there a note on how it was made?_
-3. **Collect** [5min] – a list of components → start for [your own components](design-system.md#exercise-your-own-components)
+1. **List the components** [3min] – navigation, title, lead, body text, quotes, footnotes, links, buttons, footer, colophon …
+2. **Inspect** [10min] – right-click → _Inspect_: _Which HTML elements, typefaces, sizes and colors are used?_
+3. **Collect** [2min] – a list and screenshots of different elements to → start [your own component](design-system.md#exercise-your-own-components) library later.
 
 ---
 
 ## Exercise 3: Text Hierarchy
 
-_Thu 03.12. | 15:30–16:15 | alone, in Figma_ – similar to [Typographic Basics](https://github.com/hfk-design/26-SS_text-type-tools/blob/main/input/01_introduction.md#131430-exercise-2-typographic-basics)
+_Thu 03.12. | 14:00–16:00 | alone, in Figma_ – similar to [Typographic Basics](https://github.com/hfk-design/26-SS_text-type-tools/blob/main/input/01_introduction.md#131430-exercise-2-typographic-basics)
 
 Set an excerpt of your text again and again – one typeface, one size, black on white to start. **Each step adds one means**, 2–3 variations per step:
 
@@ -42,6 +42,7 @@ Set an excerpt of your text again and again – one typeface, one size, black on
 6. \+ Weight [Medium / Bold / Black]
 7. \+ Line height & spacing
 8. \+ Typeface [serif / sans / mono]
+9. \+ Colors & dividers [background / boxes / lines]
 
 _In which step did the hierarchy become clear? Can you tell human and machine voices apart?_ Pick 3 favorites for the pin-up.
 
@@ -49,13 +50,10 @@ _In which step did the hierarchy become clear? Can you tell human and machine vo
 
 ## Examples
 
-**[Forms of Digital Publication 2026](https://formsofpublication.org/fop2026/)** – Awards
+**[Forms of Digital Publication 2026](https://formsofpublication.org/fop2026/)**
 
 - [La Luce Alpina](https://lalucealpina.ch) – Data-Orbit, CH
 - [You Can’t See Speed](https://youcantseespeed.acca.melbourne/) – Lloyd Mst & Jake Bonin, AU
-
-**Shortlist**
-
 - [DAE Code of Conduct](https://codeofconduct.designacademy.nl) – F451, FR
 - [The New Woman](https://die-neue-frau.hfbk.net) – Karla Krey, Amira Mostafa, Liudmila Savelyeva, DE
 - [For a Safer Quảng Trị](https://landmines.education) – Behalf Studio, VN
@@ -72,6 +70,16 @@ _In which step did the hierarchy become clear? Can you tell human and machine vo
 - [&SHY; magazine](https://www.andshymagazine.com/) – digital literary magazine
 - [Low-tech Magazine](https://solar.lowtechmagazine.com/) – solar-powered website
 - [The Pudding](https://pudding.cool/) – visual essays
+- [Æther – Flughafen Kloten](https://aether.ethz.ch/ausgabe/flughafen-kloten/) – ETH Zürich
+- [Wissen der Künste](https://wissenderkuenste.de/) – online publication of the DFG research training group
+- [ARCH+](https://archplus.net/de/aktuelles-heft/) – architecture magazine
+- [You Can’t Trust Music: Chimera](https://yctm.e-flux.com/chimera) – e-flux
+- [Sonic Acts Biennial 2026](https://2026.sonicacts.com/biennial/biennial-2026/)
+- [Modell und Ruine](https://modell-und-ruine.werkleitz.de/) – Werkleitz Festival 2019
+- [Archives of the Body](https://archives-of-the-body.hfbk.net/) – HFBK Hamburg
+- [compiling edge effects](https://ecologies.online/)
+- [Schauspiel Stuttgart](https://christoph-knoth.com/schauspiel-stuttgart/) – Christoph Knoth
+- [KABK Graphic Design Theses](https://kabk.github.io/) – e.g. [Action to Surface](https://kabk.github.io/govt-theses-15-tereza-rullerova-action-to-surface/) by Tereza Rullerová
 - [e-flux Journal](https://www.e-flux.com/journal/) · [Are.na Editorial](https://www.are.na/editorial) · [The Creative Independent](https://thecreativeindependent.com/) · [Rhizome](https://rhizome.org/editorial/) · [Times New Arial](https://timesnewarial.liebermannkiepereddemann.de/)
 
 ---
@@ -84,9 +92,6 @@ _In which step did the hierarchy become clear? Can you tell human and machine vo
 - [Why Do All Websites Look the Same?](https://borism.medium.com/on-the-visual-weariness-of-the-web-8af1c969ce73) – Boris Müller
 - [Designing Friction](https://designingfriction.com/) – friction against seamless interfaces
 - [How to Build a Low-tech Website?](https://solar.lowtechmagazine.com/2018/09/how-to-build-a-low-tech-website/) – Low-tech Magazine
-
-**Accessibility**
-
 - [Digital Accessibility Foundations](https://www.w3.org/WAI/courses/foundations-course/) – free online course, W3C
 
 **Typography & code**

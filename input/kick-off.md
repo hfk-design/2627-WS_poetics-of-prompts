@@ -115,7 +115,7 @@ Share a prompt you made, a mood or a movement.
 <details>
 <summary><h3>10:00–10:30 | Check-In & Continuation Story</h3></summary>
 
-Check-in: one sentence from a text you read · [Continuation Story](critical-ai-literacy.md#1-continuation-story) in groups of 4 [15min]
+Check-in: one quote from a text you read · [Continuation Story](critical-ai-literacy.md#1-continuation-story) in groups of 4 [15min]
 
 </details>
 
@@ -131,10 +131,18 @@ Check-in: one sentence from a text you read · [Continuation Story](critical-ai-
 </details>
 
 <details>
-<summary><h3>11:00–12:00 | Describing Publications & Components</h3></summary>
+<summary><h3>11:00–11:45 | Describing Publications & Components</h3></summary>
 
-1. **[Describing publications](digital-editorial.md#exercise-1-describing-publications)** [40min] – describe a website, your partner sketches it. _(Describing is prompting.)_
-2. **[Components & inspect](digital-editorial.md#exercise-2-components)** [20min]
+1. **[Describing publications](digital-editorial.md#exercise-1-describing-publications)** [30min] – describe a website, your partner sketches it. _(Describing is prompting.)_
+2. **[Components & inspect](digital-editorial.md#exercise-2-components)** [15min]
+
+</details>
+
+<details>
+<summary><h3>11:45–12:00 | Design System</h3></summary>
+
+→ [Design System](design-system.md) · [Session](design-system.md#session-deciding-on-the-design-system) – input, discuss limitations & typefaces, choose a color option  
+→ Think about the [group formation](text-work.md#group-formation) over lunch
 
 </details>
 
@@ -144,40 +152,28 @@ Check-in: one sentence from a text you read · [Continuation Story](critical-ai-
 </details>
 
 <details>
-<summary><h3>13:00–13:30 | Design System</h3></summary>
-
-→ [Design System](design-system.md) · [Session](design-system.md#session-deciding-on-the-design-system) – input, discuss limitations & typefaces, choose a color option
-
-</details>
-
-<details>
-<summary><h3>13:30–14:00 | Group Formation</h3></summary>
+<summary><h3>13:00–13:30 | Group Formation</h3></summary>
 
 → [Group Formation](text-work.md#group-formation) – find a group of 2–3 people with 2–3 texts (or a peer group if you work alone)
 
 </details>
 
 <details>
-<summary><h3>14:00–15:00 | Wireframes & Concept</h3></summary>
+<summary><h3>13:30–14:00 | Wireframes & Concept</h3></summary>
 
 → [Wireframes: Digital text is …](text-work.md#wireframes-digital-text-is-) – with your group’s texts, then a [one-sentence concept](text-work.md#one-sentence-concept)
 
 </details>
 
 <details>
-<summary><h3>15:00–15:30 | Break</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>15:30–16:15 | Text Hierarchy</h3></summary>
+<summary><h3>14:00–16:00 | Text Hierarchy</h3></summary>
 
 → [Text Hierarchy](digital-editorial.md#exercise-3-text-hierarchy) – alone, in Figma: step-by-step typographic variations
 
 </details>
 
 <details>
-<summary><h3>16:15–17:00 | Pin-Up & Discussion</h3></summary>
+<summary><h3>16:00–17:00 | Pin-Up & Discussion</h3></summary>
 
 Pin up wireframes, concepts & hierarchy variations · feedback
 

@@ -72,13 +72,13 @@ Take your time – not everything has to make sense right away. Make notes while
 
 ## Group Formation
 
-_Thu 03.12. | 13:30–14:00_ – Pin up your notes and your selected quote next to your text. Find a group of 2–3 people with 2–3 texts.
+_Thu 03.12. | 13:00–13:30_ – Pin up your notes and your selected quote next to your text. Find a group of 2–3 people with 2–3 texts.
 
 ---
 
 ## Wireframes: Digital text is …
 
-_Thu 03.12. | 14:00–15:00_ – with your group’s texts, by hand, one wireframe per statement, 5min each.  
+_Thu 03.12. | 13:30–14:00_ – with your group’s texts, by hand, one wireframe per statement, 3min each.  
 Rectangles and lines for text, text levels in the boxes. → after [Digital Materiality](https://katharinanejdl.com/digital-materiality/)
 
 1. A text has different **parts**. _What do the parts look like?_
