@@ -68,19 +68,21 @@ _In which step did the hierarchy become clear? Can you tell human and machine vo
 **Magazines & publications**
 
 - [&SHY; magazine](https://www.andshymagazine.com/) – digital literary magazine
-- [Low-tech Magazine](https://solar.lowtechmagazine.com/) – solar-powered website
-- [The Pudding](https://pudding.cool/) – visual essays
+- [Reading Machines](https://tdingsun.github.io/reading-machines/)
+- [Electronic Literature Organization](https://eliterature.org/) – collections & resources on digital literature
+- [Archives of the Body](https://archives-of-the-body.hfbk.net/) – HFBK Hamburg
+- [compiling edge effects](https://ecologies.online/) – Kim Kleinert
 - [Æther – Flughafen Kloten](https://aether.ethz.ch/ausgabe/flughafen-kloten/) – ETH Zürich
 - [Wissen der Künste](https://wissenderkuenste.de/) – online publication of the DFG research training group
+- [What Is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/) – Paul Ford, Bloomberg Businessweek (2015)
 - [ARCH+](https://archplus.net/de/aktuelles-heft/) – architecture magazine
+- [KABK Graphic Design Theses](https://kabk.github.io/) – e.g. [Action to Surface](https://kabk.github.io/govt-theses-15-tereza-rullerova-action-to-surface/) by Tereza Rullerová
 - [You Can’t Trust Music: Chimera](https://yctm.e-flux.com/chimera) – e-flux
 - [Sonic Acts Biennial 2026](https://2026.sonicacts.com/biennial/biennial-2026/)
 - [Modell und Ruine](https://modell-und-ruine.werkleitz.de/) – Werkleitz Festival 2019
-- [Archives of the Body](https://archives-of-the-body.hfbk.net/) – HFBK Hamburg
-- [compiling edge effects](https://ecologies.online/)
 - [Schauspiel Stuttgart](https://christoph-knoth.com/schauspiel-stuttgart/) – Christoph Knoth
-- [KABK Graphic Design Theses](https://kabk.github.io/) – e.g. [Action to Surface](https://kabk.github.io/govt-theses-15-tereza-rullerova-action-to-surface/) by Tereza Rullerová
-- [e-flux Journal](https://www.e-flux.com/journal/) · [Are.na Editorial](https://www.are.na/editorial) · [The Creative Independent](https://thecreativeindependent.com/) · [Rhizome](https://rhizome.org/editorial/) · [Times New Arial](https://timesnewarial.liebermannkiepereddemann.de/)
+- [Low-tech Magazine](https://solar.lowtechmagazine.com/) – solar-powered website
+- [e-flux Journal](https://www.e-flux.com/journal/) · [Are.na Editorial](https://www.are.na/editorial) · [The Creative Independent](https://thecreativeindependent.com/) · [Rhizome](https://rhizome.org/editorial/) · [Times New Arial](https://timesnewarial.liebermannkiepereddemann.de/) · [The Pudding](https://pudding.cool/)
 
 ---
 
@@ -91,6 +93,7 @@ _In which step did the hierarchy become clear? Can you tell human and machine vo
 - [Digital Materiality](https://katharinanejdl.com/digital-materiality/) – interaction concepts for literary texts
 - [Why Do All Websites Look the Same?](https://borism.medium.com/on-the-visual-weariness-of-the-web-8af1c969ce73) – Boris Müller
 - [Designing Friction](https://designingfriction.com/) – friction against seamless interfaces
+- [The Handmade Web](https://luckysoap.com/statements/handmadeweb.html) – J. R. Carpenter
 - [How to Build a Low-tech Website?](https://solar.lowtechmagazine.com/2018/09/how-to-build-a-low-tech-website/) – Low-tech Magazine
 - [Digital Accessibility Foundations](https://www.w3.org/WAI/courses/foundations-course/) – free online course, W3C
 

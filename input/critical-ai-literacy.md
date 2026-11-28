@@ -107,7 +107,7 @@ Shared guidelines with Lukas on Tue 08.12., based on your [first position](resea
 
 _Tue 01.12. | 15:30–16:10 | groups of 2–3_
 
-1. **Read** [20min] – one layer of the [AI Traps](#ai-traps-for-designers) or two [AI Myths](#ai-myths): _What does it mean? Where have you experienced it? How can we avoid it?_
+1. **Research** [20min] – one of the [AI Traps](#ai-traps-for-designers) or [AI Myths](#ai-myths), a topic from the [deep-dive](#deep-dive-demystifying-ai) or a reference from the [input](#input): _What is it about – in your own words? Where do you see it in your own work, studies or everyday life?_
 2. **Share** [20min] – 2min per group, with an example. Take notes for your [first position](research-journal.md#exercise-a-first-position).
 
 ---
