@@ -27,13 +27,13 @@ _The title “The Poetics of the Prompts” was coined by Jenifer Becker and Jos
 
 ## Inputs
 
-- [Kick-Off](input/kick-off.md) – schedule for 1.12. & 3.12.
-- [Text Work](input/text-work.md) – the texts, reading, text analysis, wireframing
-- [Digital Editorial](input/digital-editorial.md) – examining publications, components, hierarchy, references
-- [Design System](input/design-system.md) – typefaces, color schemes, tokens & limitations
-- [Critical AI Literacy](input/critical-ai-literacy.md) – experiments, AI myths & traps, writing with AI
-- [Research Journal](input/research-journal.md) – documenting & disclosing your use of AI
-- [Cheat Sheet & References](cheat-sheet.md) – typography, code, AI & projects
+- [**Kick-Off**](input/kick-off.md) – schedule for 1.12. & 3.12.
+- [**Text Work**](input/text-work.md) – the texts, reading, text analysis, wireframing
+- [**Digital Editorial**](input/digital-editorial.md) – examining publications, components, hierarchy, references
+- [**Design System**](input/design-system.md) – typefaces, color schemes, tokens & limitations
+- [**Critical AI Literacy**](input/critical-ai-literacy.md) – experiments, AI myths & traps, writing with AI
+- [**Research Journal**](input/research-journal.md) – documenting & disclosing your use of AI
+- [**Cheat Sheet & References**](cheat-sheet.md) – typography, code & AI
 
 ## Dates & Times
 
@@ -60,39 +60,30 @@ _Block B | KW 49–52 and KW 2–4 | 10:00–17:00_
 
 ## Assignment
 
-**1. Digital editorial for 2-3 texts**  
-In small groups, you design editorials for 2-3 literary [**texts**](input/text-work.md) each, tailored for the screen. The editorials will be translated into code (week 1-3 hand-coded, afterwards vibe-coding allowed) and combined into one shared digital literary magazine.
-
-To create a unified digital publication from the various texts, we will decide on a shared [**design system**](input/design-system.md) with a predefined color scheme and fonts at the beginning.
+**1. Digital editorial for 2–3 texts**  
+In small groups, you design editorials for 2–3 [**texts**](input/text-work.md) for the screen and code them (weeks 1–3 by hand, then vibe coding allowed). All editorials share one [**design system**](input/design-system.md) and become one digital magazine.
 
 **2. Research journal & written position**  
-To make visible where AI-augmented tools were used and develop your own position on it: throughout the semester, everyone keeps a [**research journal**](input/research-journal.md) to document their prompts, reflections and process. At the end, you should be able to annotate where and how AI was used and develop a **written position** (e.g. a manifesto, a set of thoughts or tips, see [_Thoughts towards vibe coding_](https://hfkbremen.sharepoint.com/:w:/s/S26BlockBTextTypeTools/cQrVSmIL7ODMSo9VGdRpfl-2EgUD1-pyCUHNydv1e8MlNIWOnQ) as an example).
+Everyone keeps a [**research journal**](input/research-journal.md) on prompts, process and reflections – and ends with a **written position** on using AI (e.g. a manifesto, see [_Thoughts towards vibe coding_](https://hfkbremen.sharepoint.com/:w:/s/S26BlockBTextTypeTools/cQrVSmIL7ODMSo9VGdRpfl-2EgUD1-pyCUHNydv1e8MlNIWOnQ)).
 
 ## Texts
 
-The magazine is built from **15+ texts that emerged from an AI-assisted writing practice**. Some of them were created in the context of the AI Lab of the Literaturinstitut Hildesheim (ed. Jenifer Becker). Each group takes on 2–3 of these texts and designs and codes the editorials for them.
+**15+ texts from an AI-assisted writing practice**, many from the AI Lab of the Literaturinstitut Hildesheim (ed. Jenifer Becker).
 
-→ [**Text Work**](input/text-work.md)  
-→ [**Text Documents**](https://hfkbremen.sharepoint.com/:f:/r/sites/W26PoetikderPrompts/Freigegebene%20Dokumente/Forms/AllItems.aspx?id=%2Fsites%2FW26PoetikderPrompts%2FFreigegebene%20Dokumente%2FGeneral%2F01%5FTexts&p=true&share=cgpyRmIiJYS7SaCHmQoJJLWEEgUBW2KyFctz3nH97%2DsptYM%2Dhw)
+→ [**Text Work**](input/text-work.md) · [**Text Documents**](https://hfkbremen.sharepoint.com/:f:/r/sites/W26PoetikderPrompts/Freigegebene%20Dokumente/Forms/AllItems.aspx?id=%2Fsites%2FW26PoetikderPrompts%2FFreigegebene%20Dokumente%2FGeneral%2F01%5FTexts&p=true&share=cgpyRmIiJYS7SaCHmQoJJLWEEgUBW2KyFctz3nH97%2DsptYM%2Dhw)
 
-## Requirements
+## Requirements & Assessment
 
-Attendance of 80% is required. Being late three times (> 10 min) counts as one absence. If you must miss a session, please email us in advance.
-
-Please do not choose any theory sessions on Tuesdays or Thursdays to avoid clashes.
-
-## Assessment
-
-- **Performance:** Attendance, active participation, project development & documentation
-- **Form:** Design concept, documentation
+- **Attendance:** 80% – three late arrivals (> 10 min) count as one absence. Please email us in advance if you can’t come.
+- **No theory sessions** on Tuesdays or Thursdays.
 - **Criteria:** »Contexts / Concepts« · »Create« · »Tools« · »Skills« · »Transfer«
+- **Performance:** attendance, active participation, project development (see assignment) & documentation
+- **Documentation:** due 15.03. → [documentation guidelines](https://github.com/hfk-design/documents/blob/main/documentation-guidelines.md)
 
 ## Preparation for the Kick-Off (Tue 1.12.)
 
-- **Bring your own computer** (no tablets) with a working Wi-Fi connection.
-- **Eduroam:** Make sure your Wi-Fi works  
-  → [Guide](https://hfkbremen.sharepoint.com/sites/ITSupport/SitePages/wifi.aspx), [IT Support](https://www.hfk-bremen.de/en/about-the-university/administration/department-5-controlling-and-it).
-- **Key chip:** add your key chip number to the survey.
+- **Own computer** (no tablets) with working Wi-Fi → [Guide](https://hfkbremen.sharepoint.com/sites/ITSupport/SitePages/wifi.aspx), [IT Support](https://www.hfk-bremen.de/en/about-the-university/administration/department-5-controlling-and-it)
+- **Survey & key chip:** fill in the survey and add your key chip number.
 
 ## Collaborators
 
@@ -115,5 +106,7 @@ Lukas Siemoneit (he/him) is based in Hamburg, Germany and works as a freelance g
 - [Uploads & Assignments](https://hfkbremen.sharepoint.com/:f:/r/sites/W26PoetikderPrompts/Freigegebene%20Dokumente/Forms/AllItems.aspx?id=%2Fsites%2FW26PoetikderPrompts%2FFreigegebene%20Dokumente%2FGeneral%2F05%5FUploads%20%26%20Assignments&p=true&share=cgp6TuZPcKTpTpu%2DVTQUZSXKEgUB9cAmf1NtSX3v4H4E6AxESw)
 
 ---
+
+> **AI Disclaimer:** Content and structure are human-created; Claude was used to formulate and review the texts.
 
 ← **README** · [Kick-Off](input/kick-off.md) · [Text Work](input/text-work.md) · [Digital Editorial](input/digital-editorial.md) · [Design System](input/design-system.md) · [Critical AI Literacy](input/critical-ai-literacy.md) · [Research Journal](input/research-journal.md) · [Cheat Sheet & References](cheat-sheet.md)

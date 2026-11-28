@@ -110,11 +110,11 @@ _optional, in your group_ – Design the building blocks you’ll reuse across y
 
 ## Session: Deciding on the design system
 
-_Thu 03.12. | 13:00–13:45_
+_Thu 03.12. | 13:00–13:30_
 
 1. **Input** [10min] – design systems
-2. **Discuss** – limitations, typefaces
-3. **Choose** – between the two color options
+2. **Discuss** [10min] – limitations, typefaces
+3. **Choose** [10min] – between the two color options
 
 ---
 

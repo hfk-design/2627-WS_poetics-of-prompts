@@ -1,7 +1,7 @@
 # Cheat Sheet & References
 
 - [Typography](#typography) · [Finding typefaces](#finding-typefaces) · [Foundries](#foundries) · [Inspiration](#inspiration) · [Tools](#tools) · [Code](#code)
-- [Using LLMs](#using-llms) · [Alternative LLMs](#alternative-llms) · [Prompt ideas](#prompt-ideas) · [System prompt ideas](#system-prompt-ideas) · [Critical AI literacy](#critical-ai-literacy) · [Projects](#projects)
+- [Using LLMs](#using-llms) · [Alternative LLMs](#alternative-llms) · [Prompt ideas](#prompt-ideas) · [System prompt ideas](#system-prompt-ideas) · [Critical AI literacy](#critical-ai-literacy)
 
 ---
 
@@ -57,24 +57,23 @@
 
 ## Inspiration
 
-- **Digital publications** → see [examples](input/digital-editorial.md#examples)
+- → see [_Digital Editorial_ examples](input/digital-editorial.md#examples)
 - [Hover States](https://www.hoverstat.es/)
 - [Godly](https://godly.website/)
 - [Hallo Internet](https://hallointer.net/)
 - [loadmo.re](https://www.instagram.com/loadmo.re/)
-- [Unusable Websites: Tools](https://burg-halle.de/unusable-websites/tools/)
 
 ## Tools
 
-### Collections of tools
-
-- [Mod-Lab](https://www.mod-lab.org/)
-- [Alvin Ashiatey’s list](https://www.are.na/alvin-ashiatey/tools-kwijylfcvqq)
-
 ### Colors
 
-- [Wada Sanzo | A Dictionary of Color Combinations](https://sanzo-wada.dmbk.io)
 - [Coolors](https://coolors.co)
+- [Wada Sanzo | A Dictionary of Color Combinations](https://sanzo-wada.dmbk.io)
+
+### Alternative tools
+
+- [List of web-based tools – by Alvin Ashiatey](https://www.are.na/alvin-ashiatey/tools-kwijylfcvqq)
+- [Mod-Lab](https://www.mod-lab.org/)
 
 ### VS Code
 
@@ -83,12 +82,6 @@
 - [VS Code Shortcuts](https://www.youtube.com/watch?v=My0o3k5hjyI)
 - Plugin: [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 - Plugin: [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) ([Prettier Tutorial](https://www.youtube.com/watch?v=drtxWx1XojI))
-
-### Writing & text tools
-
-- [plauder.app](https://plauder.app) – sentence variations by rules, Gregor Weichbrodt
-- [Automatengedichtautomat](https://www.hannesbajohr.de/automatengedichtautomat/) – rearranges, mixes and shortens your text, Hannes Bajohr
-- [DeepL](https://www.deepl.com/) – translation
 
 ---
 
@@ -190,10 +183,6 @@ A system prompt sets the role and tone of a model for the whole conversation. Us
 - [Better Images of AI](https://betterimagesofai.org/)
 - [Emotional Glossary of Creative AI](https://slideslive.com/38994391/emotional-glossary-of-creative-al) – Alexa Steinbrück
 - [AI-Labkit](https://ai-labkit.de/) – Literaturinstitut Hildesheim
-- [How to Build a Low-tech Website?](https://solar.lowtechmagazine.com/2018/09/how-to-build-a-low-tech-website/)
-
-## Projects
-
 - [Shield Font](https://shieldfont.org/) – an open-source typeface that protects written work by poisoning unauthorized AI training datasets
 
 ---

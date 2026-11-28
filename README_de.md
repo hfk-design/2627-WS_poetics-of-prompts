@@ -27,13 +27,13 @@ _Der Titel „Poetik der Prompts“ stammt von Jenifer Becker und Josefine Soppa
 
 ## Inputs _(EN)_
 
-- [Kick-Off](input/kick-off.md) – Ablauf 1.12. & 3.12.
-- [Text-Arbeit](input/text-work.md) – die Texte, Lesen, Textanalyse, Wireframing
-- [Digitales Editorial](input/digital-editorial.md) – Publikationen untersuchen, Komponenten, Hierarchie, Referenzen
-- [Design System](input/design-system.md) – Schriften, Farbschemata, Tokens & Limitationen
-- [Kritische AI-Literacy](input/critical-ai-literacy.md) – Experimente, AI-Mythen & -Fallen, Schreiben mit KI
-- [Research Journal](input/research-journal.md) – KI-Nutzung dokumentieren & offenlegen
-- [Cheat Sheet & Referenzen](cheat-sheet.md) – Typografie, Code, KI & Projekte
+- [**Kick-Off**](input/kick-off.md) – Ablauf 1.12. & 3.12.
+- [**Text-Arbeit**](input/text-work.md) – die Texte, Lesen, Textanalyse, Wireframing
+- [**Digitales Editorial**](input/digital-editorial.md) – Publikationen untersuchen, Komponenten, Hierarchie, Referenzen
+- [**Design System**](input/design-system.md) – Schriften, Farbschemata, Tokens & Limitationen
+- [**Kritische AI-Literacy**](input/critical-ai-literacy.md) – Experimente, AI-Mythen & -Fallen, Schreiben mit KI
+- [**Research Journal**](input/research-journal.md) – KI-Nutzung dokumentieren & offenlegen
+- [**Cheat Sheet & Referenzen**](cheat-sheet.md) – Typografie, Code & KI
 
 ## Termine & Zeiten
 
@@ -61,38 +61,29 @@ _Block B | KW 49–52 und KW 2–4 | 10:00–17:00 Uhr_
 ## Aufgabe
 
 **1. Digitales Editorial für 2–3 Texte**  
-In Kleingruppen gestaltet ihr Editorials zu je 2–3 literarischen [**Texten**](input/text-work.md) für den Screen. Die Editorials werden anschließend in Code übersetzt (Woche 1–3 von Hand gecodet, danach ist Vibe Coding erlaubt) und zu einem gemeinsamen digitalen Literaturmagazin zusammengeführt.
-
-Um aus den verschiedenen Texten eine einheitliche digitale Publikation zu erstellen, legen wir zu Beginn ein gemeinsames [**Designsystem**](input/design-system.md) mit einem vordefinierten Farbschema und festgelegten Schriftarten fest.
+In Kleingruppen gestaltet ihr Editorials zu 2–3 [**Texten**](input/text-work.md) für den Screen und codet sie (Woche 1–3 von Hand, danach Vibe Coding erlaubt). Alle Editorials teilen ein [**Designsystem**](input/design-system.md) und werden zu einem digitalen Magazin.
 
 **2. Research Journal & schriftliche Positionierung**  
-Um sichtbar zu machen, wo KI-gestützte Tools eingesetzt wurden, und eine eigene Haltung dazu zu entwickeln, führt jede\*r während des Semesters ein [**Research Journal**](input/research-journal.md), in dem Prompts, Reflexionen und der Prozess dokumentiert werden. Am Ende solltet ihr annotieren können, wo und wie KI eingesetzt wurde, und eine schriftliche Positionierung entwickeln (z. B. ein Manifest oder eine Sammlung von Gedanken, siehe [_Thoughts towards vibe coding_](https://hfkbremen.sharepoint.com/:w:/s/S26BlockBTextTypeTools/cQrVSmIL7ODMSo9VGdRpfl-2EgUD1-pyCUHNydv1e8MlNIWOnQ) als Beispiel).
+Jede\*r führt ein [**Research Journal**](input/research-journal.md) zu Prompts, Prozess und Reflexionen – am Ende steht eine **schriftliche Positionierung** zum Einsatz von KI (z. B. ein Manifest, siehe [_Thoughts towards vibe coding_](https://hfkbremen.sharepoint.com/:w:/s/S26BlockBTextTypeTools/cQrVSmIL7ODMSo9VGdRpfl-2EgUD1-pyCUHNydv1e8MlNIWOnQ)).
 
 ## Texte
 
-Das Magazin entsteht aus **15+ Texten, die aus einer KI-gestützten Schreibpraxis hervorgegangen sind**. Einige davon sind im Kontext des AI Labs des Literaturinstituts Hildesheim entstanden (ed. Jenifer Becker). Jede Gruppe übernimmt 2–3 dieser Texte und gestaltet und codet die Editorials dazu.
+**15+ Texte aus einer KI-gestützten Schreibpraxis**, viele aus dem AI Lab des Literaturinstituts Hildesheim (ed. Jenifer Becker).
 
-→ [**Text-Arbeit**](input/text-work.md)  
-→ [**Textdokumente**](https://hfkbremen.sharepoint.com/:f:/r/sites/W26PoetikderPrompts/Freigegebene%20Dokumente/Forms/AllItems.aspx?id=%2Fsites%2FW26PoetikderPrompts%2FFreigegebene%20Dokumente%2FGeneral%2F01%5FTexts&p=true&share=cgpyRmIiJYS7SaCHmQoJJLWEEgUBW2KyFctz3nH97%2DsptYM%2Dhw)
+→ [**Text-Arbeit**](input/text-work.md) · [**Textdokumente**](https://hfkbremen.sharepoint.com/:f:/r/sites/W26PoetikderPrompts/Freigegebene%20Dokumente/Forms/AllItems.aspx?id=%2Fsites%2FW26PoetikderPrompts%2FFreigegebene%20Dokumente%2FGeneral%2F01%5FTexts&p=true&share=cgpyRmIiJYS7SaCHmQoJJLWEEgUBW2KyFctz3nH97%2DsptYM%2Dhw)
 
-## Anforderungen
+## Anforderungen & Prüfung
 
-Anwesenheit von 80 % ist erforderlich. Drei Verspätungen (> 10 Min.) werden als eine Abwesenheit gewertet. Bitte im Voraus per Mail Bescheid geben, falls ihr nicht kommen könnt.
-
-Bitte DI / DO keine Theorieveranstaltung wählen, um Überschneidungen zu vermeiden.
-
-## Prüfung
-
-- **Prüfungsleistung:** Anwesenheit, aktive Teilnahme, Projektentwicklung & Dokumentation
-- **Prüfungsform:** Gestalterischer Entwurf, Dokumentation
+- **Anwesenheit:** 80 % – drei Verspätungen (> 10 Min.) zählen als eine Abwesenheit. Bitte vorher per Mail Bescheid geben, falls ihr nicht kommen könnt.
+- **Keine Theorieveranstaltungen** am Dienstag oder Donnerstag.
 - **Prüfungskriterien:** »Contexts / Concepts« · »Create« · »Tools« · »Skills« · »Transfer«
+- **Prüfungsleistung:** Anwesenheit, aktive Teilnahme, Projektentwicklung (siehe Aufgabe) & Dokumentation
+- **Dokumentation:** Abgabe bis 15.03. → [Dokumentations-Guidelines](https://github.com/hfk-design/documents/blob/main/documentation-guidelines.md)
 
 ## Vorbereitung auf das Kick-Off (Di 1.12.)
 
-- **Bringt einen eigenen Computer mit** (kein Tablet) mit funktionierendem WLAN.
-- **Eduroam:** Stellt sicher, dass euer WLAN funktioniert  
-  → [Anleitung](https://hfkbremen.sharepoint.com/sites/ITSupport/SitePages/wifi.aspx), [IT-Support](https://www.hfk-bremen.de/en/about-the-university/administration/department-5-controlling-and-it).
-- **Schlüsselchip:** Chipnummer in die Liste eintragen (Link folgt).
+- **Eigener Computer** (kein Tablet) mit funktionierendem WLAN → [Anleitung](https://hfkbremen.sharepoint.com/sites/ITSupport/SitePages/wifi.aspx), [IT-Support](https://www.hfk-bremen.de/en/about-the-university/administration/department-5-controlling-and-it)
+- **Umfrage & Schlüsselchip:** Umfrage ausfüllen und Chipnummer eintragen (Link folgt).
 
 ## Mitwirkende
 
@@ -115,5 +106,7 @@ Lukas Siemoneit (er/ihm) lebt in Hamburg und arbeitet als freiberuflicher Grafik
 - [Uploads & Aufgaben](https://hfkbremen.sharepoint.com/:f:/r/sites/W26PoetikderPrompts/Freigegebene%20Dokumente/Forms/AllItems.aspx?id=%2Fsites%2FW26PoetikderPrompts%2FFreigegebene%20Dokumente%2FGeneral%2F05%5FUploads%20%26%20Assignments&p=true&share=cgp6TuZPcKTpTpu%2DVTQUZSXKEgUB9cAmf1NtSX3v4H4E6AxESw)
 
 ---
+
+> **AI Disclaimer:** Inhalt und Struktur sind von Menschen erstellt; Claude wurde zum Formulieren und Überprüfen der Texte genutzt.
 
 ← **README** · [Kick-Off](input/kick-off.md) · [Text-Arbeit](input/text-work.md) · [Digitales Editorial](input/digital-editorial.md) · [Design System](input/design-system.md) · [Kritische AI-Literacy](input/critical-ai-literacy.md) · [Research Journal](input/research-journal.md) · [Cheat Sheet & Referenzen](cheat-sheet.md)
