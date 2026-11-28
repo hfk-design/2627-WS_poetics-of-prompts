@@ -46,7 +46,7 @@ _Thu 03.12. | 11:40–12:00 | in pairs_
    - _Is there anything that says how the page was made? A colophon, credits, a note on AI?_
 3. **Shared list [5min]**
    - Add your components to the shared list. Mark the ones our magazine will need.
-   - This list is the starting point for our **shared design system**: every component we need will be designed once and used by all groups.
+   - Use this list as a starting point for [your own components](design-system.md#exercise-your-own-components) – designed once, reused across your editorials.
 
 ---
 

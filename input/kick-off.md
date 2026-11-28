@@ -171,7 +171,7 @@ Welcome to _The Poetics of the Prompts_! Over the first two days we’ll get to 
 → [Digital Editorial: Describing Publications](digital-editorial.md#exercise-1-describing-publications) · [Components](digital-editorial.md#exercise-2-components)
 
 1. **Describing publications** – in pairs: describe a digital publication to your partner – without showing it. Your partner sketches it. _What gets lost when you translate a layout into language?_ (Spoiler: this is what prompting is.) [40min]
-2. **Components & inspect** – break the publication down into its components (navigation, title, lead, footnote, …) and inspect the HTML. Together we build a shared list of components for our magazine. [20min]
+2. **Components & inspect** – break the publication down into its components (navigation, title, lead, footnote, …) and inspect the HTML. Together we collect a list of components. [20min]
 
 </details>
 
@@ -185,7 +185,7 @@ Welcome to _The Poetics of the Prompts_! Over the first two days we’ll get to 
 
 → [Design System](design-system.md) · [Session](design-system.md#session-deciding-on-the-design-system)
 
-Together we decide on the shared design system for the magazine: the color schemes and the typefaces.
+Input on design systems, discussion of our limitations and typefaces – and we choose between the two color options.
 
 </details>
 
