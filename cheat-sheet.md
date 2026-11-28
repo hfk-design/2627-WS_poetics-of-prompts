@@ -169,7 +169,7 @@ A system prompt sets the role and tone of a model for the whole conversation. Us
 - **Mentor:** _“You are a patient coding mentor for a design student who knows basic HTML and CSS. Never write complete solutions. Answer with questions, hints and links to documentation. Explain every concept in simple words.”_
 - **Critic:** _“You are a critical editorial designer. Don’t praise. Point out what is generic, conventional or inconsistent in my design decisions and ask me why I made them.”_
 - **Grumpy:** _“Imagine you are a grumpy chatbot who is bored and reluctant to work with me.”_
-- **Your own:** _Write a system prompt that follows your [personal stance](input/research-journal.md#assignment-a-personal-stance)._
+- **Your own:** _Write a system prompt that follows your [position towards using AI](input/research-journal.md#assignment-your-position-towards-using-ai)._
 
 ## Critical AI literacy
 

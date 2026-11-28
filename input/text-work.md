@@ -52,7 +52,7 @@ _Tue 01.12. | 13:00–14:15_
 
 ## Reading
 
-Take your time – not everything has to make sense right away. Make notes while reading, e.g. in your [research journal](research-journal.md):
+Take your time – not everything has to make sense right away. Make notes while reading, on the paper or in your [research journal](research-journal.md):
 
 - **A quote** – write down one sentence or line that stayed with you.
 - **In one sentence** – _What is the text about, as far as you can tell?_
@@ -65,40 +65,48 @@ Take your time – not everything has to make sense right away. Make notes while
 ## Text Analysis
 
 1. **Text levels** – title, author, lead, body, headings, voices, quotes, prompts, generated output, footnotes, …
-2. **Topics** – topics and motifs
+2. **Layers** – topics, motifs, structure, grammar, repetitions
 3. **Interpretation** – _What does the text want from its readers? How do you react to it?_
 
 ---
 
 ## Group Formation
 
-_Thu 03.12. | 13:30–14:00_ – Pin up your quote next to your text. Find a group of 2–3 people with 2–3 texts.
+_Thu 03.12. | 13:30–14:00_ – Pin up your notes and your selected quote next to your text. Find a group of 2–3 people with 2–3 texts.
 
 ---
 
 ## Wireframes: Digital text is …
 
-_Thu 03.12. | 14:00–15:00_ – with your group’s texts, by hand, one wireframe per statement, 5min each. Rectangles and lines for text, text levels in the boxes. → after [Digital Materiality](https://katharinanejdl.com/digital-materiality/)
+_Thu 03.12. | 14:00–15:00_ – with your group’s texts, by hand, one wireframe per statement, 5min each.  
+Rectangles and lines for text, text levels in the boxes. → after [Digital Materiality](https://katharinanejdl.com/digital-materiality/)
 
-1. Digital **text** is text in the digital space. _Which parts does your text consist of?_
-2. A text has different **layers**. _Different voices (human ↔ machine)? Quotes to highlight?_
-3. It is **responsive**. _Sketch it on a phone._
-4. It is **tangible**. _What happens when you click, touch or scroll?_
-5. It is **not static**. _It can change, have versions, parameters or dependencies._
-6. The reader can **influence** it. _Reading order and combinations change its meaning._
-7. It can be **participatory**. _Comment, annotate, rewrite._
+1. A text has different **parts**. _What do the parts look like?_
+2. A text has different **layers**. _Which different voices do you want to highlight (human ↔ machine, quotes) and how?_
+3. A text has different **audiences**. _Who is your text for (kids, gamers, machines, deep-readers ...)?_
+4. A text has different **goals**. \_How do you want it to feel (playful, fast, slow, spiritual, calculated ...)?\_\_
+5. It is **responsive**. _Sketch it on a phone._
+6. It is **tangible**. _What happens when you click, touch or scroll?_
+7. It is **not static**. _It can change, have versions, parameters or dependencies._
+8. The reader can **influence** it. _Reading order and combinations change its meaning._
+9. It can be **participatory**. _Comment, annotate, rewrite._
+10. Choose your own prompt.
 
 _Which wireframe surprises you? Which one fits the text?_
 
+<img src="https://cdn.dribbble.com/userupload/21086327/file/original-92f1b0b4cc61541cd042aae09f8147d4.jpeg" alt="Hand-drawn wireframe" width="400">
+
+<sub>Example: [Portfolio Wireframe](https://dribbble.com/shots/2738498-Portfolio-Wireframe) on Dribbble</sub>
+
 ### One-Sentence Concept
 
-An idea or a layout description – e.g.
+Sum up your idea / layout in one sentence or metaphor – e.g.
 
-> _“The poem is generated letter by letter while scrolling – the reader produces the text.”_
+> _“The poem is generated letter by letter while scrolling – the reader produces the text, revealing the probability for each token.”_
 
-> _“Human and machine voices run side by side in two columns that drift apart as you read.”_
+> _“Prompt and reponses run side by side in two columns that drift apart as you read.”_
 
-We use it in every feedback round – and to check whether your design (and your prompts) still follow it.
+> _“The layout is a labyrinth, where the reader gets lost between human and generated voice, never sure who is speaking.”_
 
 **Process** (↻ iterative): Text → Concept → Wireframes → Prototype → Design → Code
 

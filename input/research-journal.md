@@ -1,6 +1,6 @@
 # Research Journal
 
-Everyone keeps a research journal throughout the semester: what you tried, how you used (or didn’t use) AI tools, how it felt. A place for thinking, not for polished results.
+Everyone keeps a research journal throughout the semester: what you tried, how you used (or didn’t use) AI tools, how it felt. A place for process, reflection and developing your own [position towards using AI](#assignment-your-position-towards-using-ai).
 
 ---
 
@@ -29,7 +29,7 @@ Feeling: …
 
 _Tue 01.12. | 16:10–16:50 | groups of 2–3 | 20min_ – after the input and the AI myths & traps
 
-Draft a manifesto on using LLMs for vibe coding and design:
+Draft a first manifesto on using LLMs for vibe coding and design:
 
 - _What should LLMs do for us – and what not?_
 - _What do we want to learn ourselves?_
@@ -37,7 +37,7 @@ Draft a manifesto on using LLMs for vibe coding and design:
 - _How do we deal with the authors’ texts?_
 - _How do we make our use of AI visible?_
 
-Then start your journal: today’s experiments and **one quote** from a text you liked. **For Tue 08.12.**, refine it – with Lukas we turn it into shared guidelines (→ [Thoughts towards vibe coding](https://github.com/design-hfkbremen/S26_text-type-tools/blob/main/use-of-ai.md)). At the end, everyone writes their own [personal stance](#assignment-a-personal-stance).
+Then start your journal: today’s experiments and **one quote** from a text you liked. **For Tue 08.12.**, refine it – with Lukas we turn it into shared guidelines (→ [Thoughts towards vibe coding](https://github.com/design-hfkbremen/S26_text-type-tools/blob/main/use-of-ai.md)). At the end, everyone rewrites their own [position towards using AI](#assignment-your-position-towards-using-ai).
 
 ---
 
@@ -52,9 +52,9 @@ Then start your journal: today’s experiments and **one quote** from a text you
 
 ---
 
-## Assignment: A Personal Stance
+## Assignment: Your position towards using AI
 
-_due for the final presentation_ – max. 1 page on your stance towards AI tools in design and coding: _What should be automated – and what remain yours? Which dependencies do you accept? Who do you want to collaborate with?_
+_due for the final presentation [28.01.]_ – A written reflection, some thoughts or a manifesto on your stance towards AI tools in design and coding: _What should be automated – and what remain yours? Which dependencies do you accept? Who do you want to collaborate with?_
 
 Example by Lukas:
 
@@ -78,14 +78,20 @@ Each group discloses its own use of AI in its editorials. A suggestion:
 | 2     | AI-assisted  | parts generated, then reviewed and edited by us |
 | 3     | AI-generated | parts generated and used without changes        |
 
-> _Design: no AI. Code: AI-assisted (Le Chat) – scroll interaction generated, then rewritten. Text: generated passages marked in monospace._
+> _Design: no AI. Code: AI-assisted (Le Chat) – scroll interaction generated, then rewritten._
 
-_Where does the disclosure go? Can it be part of the design instead of a disclaimer?_
+<br>
+
+  <img src="https://i.guim.co.uk/img/media/d9977d7dac1779f554c086045fe12bbefcc7345f/0_0_3000_2513/master/3000.jpg?width=1900&dpr=2&s=none&crop=none" alt="AI labels under EU rules" width="450">
+
+<sub>[AI labels to be compulsory on authentic-looking content under EU rules](https://www.theguardian.com/technology/2026/jul/31/ai-labels-to-be-compulsory-on-authentic-looking-content-under-eu-rules) – The Guardian, July 2026</sub>
+
+**References:**
 
 - [EU Code of Practice on marking and labelling AI-generated content](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content) (2026) → [summary by IPTC](https://iptc.org/news/eu-ai-transparency-code-of-practice-june-2026/)
 - [Ghost in the Machine](https://notaidoc.com/) – its “NOT AI” mark
-- [Shield Font](https://shieldfont.org/) – protects text against AI training
 - [Usage of AI note](https://auspicious-team-8fb.notion.site/KABK-Towards-Co-Creation-2e56816dc4818000aa32cd8b1cd0d96d) – _“I left some spelling mistakes on purpose – so you can recognize the human parts.”_
+- [Shield Font](https://shieldfont.org/) – protects text against AI training
 
 ---
 
