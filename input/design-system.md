@@ -27,8 +27,8 @@ Design systems have a long history in **corporate design manuals** – from airl
 
 | Limitation        | What it means                                                                                                                                                         |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Color scheme**  | 3 options – each with a **primary color**, a **highlight**, **shadows** and **greytones**, stretched into tonal palettes. Each group chooses one.                     |
-| **Typefaces**     | **Display / headline** typeface: free choice per group – custom or self-made headline fonts are welcome · **Body** typeface: sans or serif · **Monospace**            |
+| **Color scheme**  | 2 options – each with a **primary color**, a **highlight** and **greytones**, plus their shades (shadows) and tints. Each group chooses one.                     |
+| **Typefaces**     | **Display / headline** typeface: a bold ABC Arizona – or a free choice per group, custom or self-made headline fonts are welcome · **Body** typeface: sans or serif · **Monospace**            |
 | **No images**     | No additional photographic or generated images. **Graphic elements are welcome:** shapes, lines, patterns, typographic ornaments, icons, SVG or code-generated forms. |
 | **Components**    | Based on our shared list of components – designed once, used by all groups.                                                                                           |
 | **AI disclosure** | A shared way to make visible where AI tools were used (→ [Making AI visible](research-journal.md#making-ai-visible)).                                                 |
@@ -43,7 +43,7 @@ _Question to think about:_ Our design system contains a monospace typeface. Coul
 
 [ABC Arizona](https://abcdinamo.com/typefaces/arizona) by Dinamo (Elias Hanzer) is a variable family that moves between **Sans, Serif, Flare, Text and Mix** – serifs can grow in or out along one axis. Human ↔ machine as a continuum, not as two categories.
 
-![ABC Arizona](https://eliashanzer.com/wp-content/uploads/2021/03/ABCArizona-News-Page17.jpg)
+<img src="https://eliashanzer.com/wp-content/uploads/2021/03/ABCArizona-News-Page17.jpg" alt="ABC Arizona" width="480">
 
 ### Mono: HAL Timezone Mono
 
@@ -53,7 +53,7 @@ _Question to think about:_ Our design system contains a monospace typeface. Coul
 
 ### Display / headline
 
-Free choice per group – a custom or self-made headline font is welcome, too. → [Finding typefaces](../cheat-sheet.md#finding-typefaces) · [Foundries](../cheat-sheet.md#foundries)
+By default a **bold weight of ABC Arizona** – or a free choice per group: a custom or self-made headline font is welcome, too. → [Finding typefaces](../cheat-sheet.md#finding-typefaces) · [Foundries](../cheat-sheet.md#foundries)
 
 > **Licenses:** Trial fonts (e.g. [ABC Dinamo trial fonts](https://abcdinamo.com/form/request-trial-fonts)) may be used for sketches and tests, but **not for publishing** on the web. For the published magazine we need web licenses – or free / open-source fonts (→ [Use & Modify](https://usemodify.com), [Velvetyne](https://velvetyne.fr/), [Open Foundry](https://open-foundry.com/)). Please check the license of your display typeface, too.
 
@@ -75,32 +75,31 @@ The same sizes as in the [text hierarchy exercise](digital-editorial.md#exercise
 
 ## Color schemes
 
-_Proposal – three options._ Each scheme has the same structure, so every editorial can switch between them by changing only the tokens.
+_Proposal – two options._ Each scheme has the same structure, so every editorial can switch between them by changing only the tokens.
 
 ### How the colors work
 
-Like in [Material Design](https://m3.material.io/styles/color/system/how-the-system-works), every scheme is built in three layers:
+Every scheme is built in three layers:
 
-1. **Key colors** – a few named colors that define the character of the scheme: a primary color, a highlight, a shadow and greytones – or, in the colorful schemes, several equal colors.
-2. **Tonal palettes** – each key color is stretched into **tones from 10 (dark) to 95 (light)**. The hue stays the same, only the lightness changes. Darker tones become **shadows**, lighter tones become **surfaces** – so a shadow is never just black or grey, but a darker version of the color itself. Use tones to build contrast: e.g. text in tone 20 on a surface in tone 90.
-3. **States** – interactive elements (links, buttons, footnotes, …) show their state with a semi-transparent **state layer** in the text color on top: _hover_ 8%, _focus_ 10%, _pressed_ 10%, _dragged_ 16%; _disabled_ elements use 38% opacity for text and 12% for the container (→ [Material: State layers](https://m3.material.io/foundations/interaction/states/state-layers)).
+1. **Key colors** – a few named colors that define the character of the scheme: a primary color, a highlight and greytones.
+2. **Shades & tints** – each key color is mixed with black (**shades**, darker) and with white (**tints**, lighter) in steps of 10%. Shades are our **shadows** – so a shadow is never just black or grey, but a darker version of the color itself. Tints become **surfaces**. → after [Shadowlord](https://noeldelgado.github.io/shadowlord/)
+3. **States** – like in [Material Design](https://m3.material.io/foundations/interaction/states/state-layers), interactive elements (links, buttons, footnotes, …) show their state with a semi-transparent **state layer** in the text color on top: _hover_ 8%, _focus_ 10%, _pressed_ 10%, _dragged_ 16%; _disabled_ elements use 38% opacity for text and 12% for the container.
 
-The tonal palettes below are generated in CIELAB lightness: same hue, tones 10–95.
+In the previews below: key colors on top, then one row per color from 90% shade (left) over the key color to 90% tint (right).
 
-### Option A: Signal – neon green, violet & purple shadows
+### Option A: Signal – neon green & violet
 
-![Color scheme Signal: key colors and tonal palettes](assets/colors/option-a.svg)
+![Color scheme Signal: key colors, shades and tints](assets/colors/option-a.svg)
 
-Bright, digital, a bit aggressive. Neon green works as a surface or highlight – not as text color on white. The shadows are purple, not black.
+Bright, digital, a bit aggressive. Neon green works as a surface or highlight – not as text color on white. Shadows come from the colors’ own darker shades.
 
 |     | Token | Color | Hex |
 | --- | ----- | ----- | --- |
 | ![#39FF14](assets/colors/39ff14.svg) | `--primary` | neon green | `#39FF14` |
 | ![#7B2FFF](assets/colors/7b2fff.svg) | `--highlight` | violet | `#7B2FFF` |
-| ![#2B1145](assets/colors/2b1145.svg) | `--shadow` | deep purple | `#2B1145` |
 | ![#F4F4F0](assets/colors/f4f4f0.svg) | `--grey-light` | paper | `#F4F4F0` |
 | ![#B5B5AE](assets/colors/b5b5ae.svg) | `--grey-mid` | grey | `#B5B5AE` |
-| ![#141414](assets/colors/141414.svg) | `--grey-dark` | ink | `#141414` |
+| ![#2B2B2B](assets/colors/2b2b2b.svg) | `--grey-dark` | dark grey | `#2B2B2B` |
 
 <details>
 <summary>States of <code>--primary</code></summary>
@@ -111,15 +110,14 @@ Bright, digital, a bit aggressive. Neon green works as a surface or highlight �
 
 ### Option B: Hypertext – hyperlink blue & coral
 
-![Color scheme Hypertext: key colors and tonal palettes](assets/colors/option-b.svg)
+![Color scheme Hypertext: key colors, shades and tints](assets/colors/option-b.svg)
 
-The colors of the early web: pure link blue (`#0000FF`), with coral as a warmer highlight. Shadows come from the blue’s own darker tones.
+The colors of the early web: pure link blue (`#0000FF`), with coral as a warmer highlight. Shadows come from the blue’s own darker shades.
 
 |     | Token | Color | Hex |
 | --- | ----- | ----- | --- |
 | ![#0000FF](assets/colors/0000ff.svg) | `--primary` | hyperlink blue | `#0000FF` |
 | ![#FF7657](assets/colors/ff7657.svg) | `--highlight` | coral | `#FF7657` |
-| ![#0A0A4A](assets/colors/0a0a4a.svg) | `--shadow` | midnight blue | `#0A0A4A` |
 | ![#FFFFFF](assets/colors/ffffff.svg) | `--grey-light` | white | `#FFFFFF` |
 | ![#C0C0C0](assets/colors/c0c0c0.svg) | `--grey-mid` | system grey | `#C0C0C0` |
 | ![#000000](assets/colors/000000.svg) | `--grey-dark` | black | `#000000` |
@@ -131,29 +129,7 @@ The colors of the early web: pure link blue (`#0000FF`), with coral as a warmer 
 
 </details>
 
-### Option C: Garden – forest, lavender, daisy, coral & sky
-
-![Color scheme Garden: key colors and tonal palettes](assets/colors/option-c.svg)
-
-Colorful and soft: several equal colors instead of one primary, always used in pairs (e.g. forest on lavender, charcoal on coral). After [sustainablepr.ie](https://sustainablepr.ie/work).
-
-|     | Token | Color | Hex |
-| --- | ----- | ----- | --- |
-| ![#00563A](assets/colors/00563a.svg) | `--forest` | forest | `#00563A` |
-| ![#AF70FF](assets/colors/af70ff.svg) | `--lavender` | lavender | `#AF70FF` |
-| ![#FFFF8E](assets/colors/ffff8e.svg) | `--daisy` | daisy | `#FFFF8E` |
-| ![#FF7657](assets/colors/ff7657.svg) | `--coral` | coral | `#FF7657` |
-| ![#8EC1FF](assets/colors/8ec1ff.svg) | `--sky` | sky blue | `#8EC1FF` |
-| ![#222B2D](assets/colors/222b2d.svg) | `--charcoal` | charcoal | `#222B2D` |
-
-<details>
-<summary>States of <code>--forest</code></summary>
-
-![States](assets/colors/states-c.svg)
-
-</details>
-
-> **Contrast:** Check every text / background combination for readability, e.g. with the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). Body text should reach at least 4.5 : 1. Rule of thumb for the tonal palettes: a difference of **50 tones or more** (e.g. 20 on 70, 30 on 90) is usually readable.
+> **Contrast:** Check every text / background combination for readability, e.g. with the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). Body text should reach at least 4.5 : 1. Rule of thumb: combine a dark shade with a light tint – e.g. text in a 60% shade on an 80% tint.
 
 ### In code
 
@@ -164,14 +140,13 @@ The tokens become CSS custom properties. Switching the scheme means switching th
   /* Option B: Hypertext */
   --primary: #0000ff;
   --highlight: #ff7657;
-  --shadow: #0a0a4a;
   --grey-light: #ffffff;
   --grey-mid: #c0c0c0;
   --grey-dark: #000000;
 
-  /* tones: lighter = mix with white, darker = mix with the shadow color */
-  --primary-90: color-mix(in oklab, var(--primary) 15%, white);
-  --primary-30: color-mix(in oklab, var(--primary) 60%, var(--shadow));
+  /* shades = mix with black (shadows), tints = mix with white (surfaces) */
+  --primary-shade-60: color-mix(in srgb, var(--primary), black 60%);
+  --primary-tint-80: color-mix(in srgb, var(--primary), white 80%);
 
   --font-body: 'ABC Arizona', serif;
   --font-mono: 'HAL Timezone Mono', monospace;
@@ -215,7 +190,7 @@ _Thu 03.12. | 13:00–13:45 | all together_
 
 1. **Input [10min]** – what is a design system? Our limitations, typefaces and color schemes.
 2. **Test [20min]** – in your groups, set the title, lead and one paragraph of one of your texts in the color schemes with the body typeface and the monospace (in Figma). _Which scheme fits your texts? Where does the monospace belong?_
-3. **Choose & adjust [15min]** – each group chooses one of the three schemes. Together we adjust the schemes and fix the type scale.
+3. **Choose & adjust [15min]** – each group chooses one of the schemes. Together we adjust the schemes and fix the type scale.
 
 Then document the decisions in a shared Figma file – our design system documentation.
 
@@ -237,7 +212,7 @@ Then document the decisions in a shared Figma file – our design system documen
 **Color & typography**
 
 - [Colorama Workshops](https://colorama.space/public-program/workshops/) – color fields & one serif
-- [Sustainable PR](https://sustainablepr.ie/work) – six colors, always used in pairs
+- [Shadowlord](https://noeldelgado.github.io/shadowlord/) – generates tints & shades of a color
 - [Wada Sanzo | A Dictionary of Color Combinations](https://sanzo-wada.dmbk.io)
 - [Coolors](https://coolors.co)
 - [ABC Dinamo](https://abcdinamo.com/) – trial fonts on request
