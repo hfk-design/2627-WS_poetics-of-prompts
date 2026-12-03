@@ -27,6 +27,7 @@ _Thu 03.12. | 11:30–11:45 | in pairs_
 3. **Collect** [2min] – a list and screenshots of different elements to → start [your own component](design-system.md#exercise-your-own-components) library later.
 
 [→ our shared component library](https://hfkbremen.sharepoint.com/:o:/s/W26PoetikderPrompts/cgoTHZfxsMBtSqTqFl0Thmf-EgUB_XXTY9lycxRzHh9_OM4Jwg)
+
 ---
 
 ## Exercise 3: Text Hierarchy
