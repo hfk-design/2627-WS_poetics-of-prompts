@@ -2,6 +2,9 @@
 
 Everyone keeps a research journal throughout the semester: what you tried, how you used (or didn’t use) AI tools, how it felt. A place for process, reflection and developing your own [position towards using AI](#assignment-your-position-towards-using-ai).
 
+**Reference: **
+[Research Diary: A Tool for Scaffolding – Marion Engin](https://www.researchgate.net/publication/268419539_Research_Diary_A_Tool_for_Scaffolding)
+
 ---
 
 ## What to write down
