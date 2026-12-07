@@ -30,7 +30,7 @@ _Der Titel „Poetik der Prompts“ stammt von Jenifer Becker und Josefine Soppa
 - [**Kick-Off**](input/kick-off.md) – Ablauf 1.12. & 3.12.
 - [**Text-Arbeit**](input/text-work.md) – die Texte, Lesen, Textanalyse, Wireframing
 - [**Digitales Editorial**](input/digital-editorial.md) – Publikationen untersuchen, Komponenten, Hierarchie, Referenzen
-- [**Design System**](input/design-system.md) – Schriften, Farbschemata, Tokens & Limitationen
+- [**Design System**](input/design-system.md) – Schriften, Farbschema, Tokens & Limitationen
 - [**Kritische AI-Literacy**](input/critical-ai-literacy.md) – Experimente, AI-Mythen & -Fallen, Schreiben mit KI
 - [**Research Journal**](input/research-journal.md) – KI-Nutzung dokumentieren & offenlegen
 - [**Cheat Sheet & Referenzen**](cheat-sheet.md) – Typografie, Code & KI

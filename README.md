@@ -30,7 +30,7 @@ _The title “The Poetics of the Prompts” was coined by Jenifer Becker and Jos
 - [**Kick-Off**](input/kick-off.md) – schedule for 1.12. & 3.12.
 - [**Text Work**](input/text-work.md) – the texts, reading, text analysis, wireframing
 - [**Digital Editorial**](input/digital-editorial.md) – examining publications, components, hierarchy, references
-- [**Design System**](input/design-system.md) – typefaces, color schemes, tokens & limitations
+- [**Design System**](input/design-system.md) – typefaces, color scheme, tokens & limitations
 - [**Critical AI Literacy**](input/critical-ai-literacy.md) – experiments, AI myths & traps, writing with AI
 - [**Research Journal**](input/research-journal.md) – documenting & disclosing your use of AI
 - [**Cheat Sheet & References**](cheat-sheet.md) – typography, code & AI
