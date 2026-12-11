@@ -68,6 +68,11 @@ Example by Lukas:
 5. Generative models deliver the statistical average. We deviate from it.
 6. Friction is material: errors, misunderstandings and glitches expand our process.
 
+**Other examples**
+- [Using LLMs with Freedom in mind](https://timrodenbroeker.de/blog/llms/) – Tim Rodenbröker
+- [On process, criteria and generative AI](https://letterror.com/ai) – LettError
+- [Thoughts on Artificial Intelligence](https://quentincreuzet.fr/writing/thoughts-on-artificial-intelligence) – Quentin Creuzet
+
 ---
 
 ## Making AI visible
