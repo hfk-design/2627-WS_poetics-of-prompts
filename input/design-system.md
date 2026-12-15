@@ -8,7 +8,7 @@ Every group designs its own editorials – a **shared design system** holds them
 
 ## Limitations
 
-- **Colors** – one of two color schemes (we decide together)
+- **Colors** – one shared color scheme: [Hypertext](#color-scheme)
 - **Typefaces** – ABC Arizona & HAL Timezone Mono
 - **No images** – no photographic or generated images; graphic elements (shapes, lines, patterns, SVG, code) are welcome
 - **AI disclosure** – each group shows its own use of AI (→ [Making AI visible](research-journal.md#making-ai-visible))
@@ -50,28 +50,9 @@ for code, prompts and generated text
 
 ---
 
-## Color schemes
+## Color scheme
 
-We decide between **two options**. Key colors on top, below their shades (← darker) and tints (lighter →), after [Shadowlord](https://noeldelgado.github.io/shadowlord/). Shades are our shadows, tints our surfaces.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**A: Signal** – neon green & violet
-
-![Signal](assets/colors/option-a.svg)
-
-- `--primary` `#39FF14`
-- `--highlight` `#7B2FFF`
-- `--grey-light` `#F4F4F0`
-- `--grey-mid` `#B5B5AE`
-- `--grey-dark` `#2B2B2B`
-
-</td>
-<td width="50%" valign="top">
-
-**B: Hypertext** – hyperlink blue & coral
+**Hypertext** – hyperlink blue & coral. Key colors on top, below their shades (← darker) and tints (lighter →), after [Shadowlord](https://noeldelgado.github.io/shadowlord/). Shades are our shadows, tints our surfaces.
 
 ![Hypertext](assets/colors/option-b.svg)
 
@@ -80,10 +61,6 @@ We decide between **two options**. Key colors on top, below their shades (← da
 - `--grey-light` `#FFFFFF`
 - `--grey-mid` `#C0C0C0`
 - `--grey-dark` `#000000`
-
-</td>
-</tr>
-</table>
 
 > Check contrast with the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) (body text min. 4.5 : 1).
 
@@ -114,7 +91,7 @@ _Thu 03.12. | 11:45–12:00_
 
 1. **Input** [5min] – design systems
 2. **Discuss** [5min] – limitations, typefaces
-3. **Choose** [5min] – between the two color options
+3. **Choose** [5min] – a color scheme (→ we chose [Hypertext](#color-scheme))
 
 ---
 
